@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Space Grotesk', 'Inter', sans-serif;
+  
+  --color-gold-50: #fbf8f3;
+  --color-gold-100: #f4ecdf;
+  --color-gold-200: #e8d9c1;
+  --color-gold-300: #d6bfa0;
+  --color-gold-400: #c5a880;
+  --color-gold-500: #bda07a;
+  --color-gold-600: #a5845c;
+  --color-gold-700: #896944;
+  --color-gold-800: #6f5334;
+  --color-gold-900: #5c432b;
+  
+  --color-dark-950: #0a0b0a;
+  --color-dark-900: #0e0f0e;
+  --color-dark-800: #141614;
+  --color-dark-700: #1a1c1a;
+  --color-dark-600: #262926;
+  --color-dark-500: #3b3f3b;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-dark-900);
+    color: #e5e7eb;
+    font-family: var(--font-sans);
+  }
+  
+  /* Custom sleek scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-dark-950);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-dark-700);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-gold-500);
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "TerraForma Residences",
+  "description": "A luxury desert home construction and design firm specializing in sustainable high-desert architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
